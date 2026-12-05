@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
     "preview": "vite preview",
-    "typecheck": "vue-tsc -b"
+    "typecheck": "vue-tsc -b",
+    "photos": "node scripts/web-photos.mjs"
   },
   "dependencies": {
     "d3-geo": "^3.1.2",
@@ -30,6 +31,7 @@
     "@types/topojson-specification": "^1.0.5",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3",
     "vite": "^8.4.1",
     "vue-tsc": "^3.4.0"

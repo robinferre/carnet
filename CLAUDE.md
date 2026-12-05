@@ -43,6 +43,8 @@ npm run preview    # preview the production build
 ## Architecture
 
 ```
+originals/                    # full-resolution photos, one folder per trip (git-ignored)
+scripts/web-photos.mjs        # originals → web photos + trip JSON (npm run photos)
 public/
   images/                     # site images (e.g. portrait.jpg for the Info page)
   photos/                     # local photos, one sub-folder per trip (photos/<slug>/...)
@@ -184,7 +186,14 @@ Since small countries are hard to tap on mobile, a **trip list** (grouped by cou
 
 ## Adding a trip
 
-1. Put the photos in `public/photos/<slug>/` (JPEG/WebP, ~2000–2400px wide).
-2. If the country is new: create `src/data/countries/<country>/country.json` with its `mapName`.
-3. Create `src/data/countries/<country>/<slug>.json` with the trip and its photos.
-4. Run `npm run dev` to check: the country lights up on the map and the trip appears in the trip list.
+1. Put the full-resolution originals in `originals/<slug>/` (git-ignored, never published). JPEG, HEIC, PNG… are all fine.
+2. If the country is new: create `src/data/countries/<country>/country.json` with its `mapName` (e.g. Scotland → `"United Kingdom"`).
+3. Optionally create `src/data/countries/<country>/<slug>.json` with just `name` and `date`.
+4. Generate the web photos and the trip JSON:
+   ```bash
+   npm run photos -- originals/<slug> <slug> --trip src/data/countries/<country>/<slug>.json
+   ```
+   `scripts/web-photos.mjs` (sharp + macOS `sips`/`mdls`) writes `public/photos/<slug>/*.jpg`: EXIF rotation applied, longest side 2400px, JPEG q82, **all metadata stripped (no GPS)**. It lists photos by capture date with real dimensions, and keeps any existing name/date/description/cover and per-photo alt/text/layout. Re-run it safely after adding photos or writing texts.
+5. Run `npm run dev` to check: the country lights up on the map and the trip appears in the trip list.
+
+Never put originals directly in `public/`: they are heavy (2–13 MB), may contain GPS location, and HEIC does not display in Chrome/Firefox.
