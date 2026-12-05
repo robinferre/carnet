@@ -1,0 +1,133 @@
+{
+  "name": "Japan",
+  "date": "September 2026",
+  "cover": "photos/japan-2026/japan_2026 - 21.jpeg",
+  "photos": [
+    {
+      "src": "photos/japan-2026/japan_2026 - 21.jpeg",
+      "alt": "Japan — photo 1",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 1.jpeg",
+      "alt": "Japan — photo 2",
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 2.jpeg",
+      "alt": "Japan — photo 3",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 3.jpeg",
+      "alt": "Japan — photo 4",
+      "width": 2400,
+      "height": 1599
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 4.jpeg",
+      "alt": "Japan — photo 5",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 5.jpeg",
+      "alt": "Japan — photo 6",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 6.jpeg",
+      "alt": "Japan — photo 7",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 7.jpeg",
+      "alt": "Japan — photo 8",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 8.jpeg",
+      "alt": "Japan — photo 9",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 9.jpeg",
+      "alt": "Japan — photo 10",
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 10.jpeg",
+      "alt": "Japan — photo 11",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 11.jpeg",
+      "alt": "Japan — photo 12",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 12.jpeg",
+      "alt": "Japan — photo 13",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 13.jpeg",
+      "alt": "Japan — photo 14",
+      "width": 1600,
+      "height": 2400
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 14.jpeg",
+      "alt": "Japan — photo 15",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 15.jpeg",
+      "alt": "Japan — photo 16",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 16.jpeg",
+      "alt": "Japan — photo 17",
+      "width": 1599,
+      "height": 2400
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 17.jpeg",
+      "alt": "Japan — photo 18",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 18.jpeg",
+      "alt": "Japan — photo 19",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 19.jpeg",
+      "alt": "Japan — photo 20",
+      "width": 2400,
+      "height": 1600
+    },
+    {
+      "src": "photos/japan-2026/japan_2026 - 20.jpeg",
+      "alt": "Japan — photo 21",
+      "width": 1599,
+      "height": 2400
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+/* Design tokens — single source of colors, typography and spacing. */
+:root {
+  color-scheme: dark;
+
+  /* Colors — strict black + blue palette */
+  --color-bg: #000000;
+  --color-surface: #060b17;
+  --color-surface-raised: #0c1528;
+  --color-border: #16233d;
+  --color-text: #e6eeff;
+  --color-text-muted: #7d93bd;
+  --color-text-faint: #445677;
+  --color-accent: #3b82f6;
+  --color-accent-strong: #60a5fa;
+  --color-land: #0d1729;
+  --color-land-hover: #172642;
+
+  /* RGB channels for translucent colors: rgb(var(--rgb-bg) / 0.8) */
+  --rgb-bg: 0 0 0;
+  --rgb-surface: 6 11 23;
+  --rgb-accent: 59 130 246;
+  --rgb-text: 230 238 255;
+
+  /* Typography — a single family across the whole site */
+  --font: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Spacing and layout */
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --content-max: 1440px;
+  --header-height: 4.5rem;
+  --radius: 4px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 600ms;
+}
+
+/*
+  Breakpoints (media queries do not support variables):
+  - mobile  : < 640px
+  - tablet  : 640px – 1023px
+  - desktop : ≥ 1024px
+*/

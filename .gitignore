@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Full-resolution photos, kept out of the site and the repository
+originals
